@@ -3,28 +3,28 @@
 class Rbtop < Formula
   desc "Bashtop rewritten in Rust: fast terminal resource monitor"
   homepage "https://github.com/gbomacfly/rbtop"
-  version "0.4.0"
+  version "0.4.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.0/rbtop-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "32736aa0f539eba52bc073ce7c53d1d46f8731bfa576812ce51cef5681c2c807"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "b7fbf179cb69b5e2f4114599f091fd47441042baecc792867ee7b3465dfab48f"
     end
     on_intel do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.0/rbtop-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5462f99476eac9b6596a856efce9822796740bf1a322468046b16b0318e6bc24"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "cb3a10d56e543761edbb9b52875b3622d1e577c9ec10d5b92c8bfbc36624c7ce"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.0/rbtop-v0.4.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f110e5ffeaa95263071f98fb45900cdf2947103a3135454a1b8b0713ca0295e1"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "68ac8e7ecea8dc69ddab8d6bf8f630c7e4b3cb07d940ae75cd12ce6952e5223a"
     end
     on_intel do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.0/rbtop-v0.4.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "938f9982636e4782bcbbc0d4705fb5c905e54135fe227ef5326edd853b3eca70"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "454f4a4b2a9fdb2bf708563c6b163cbb65bb4c1f0e88558e2443dd527e6cec88"
     end
   end
 
