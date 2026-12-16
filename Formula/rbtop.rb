@@ -3,28 +3,28 @@
 class Rbtop < Formula
   desc "Bashtop rewritten in Rust: fast terminal resource monitor"
   homepage "https://github.com/gbomacfly/rbtop"
-  version "0.4.1"
+  version "0.4.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "b7fbf179cb69b5e2f4114599f091fd47441042baecc792867ee7b3465dfab48f"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.2/rbtop-v0.4.2-aarch64-apple-darwin.tar.gz"
+      sha256 "03425af0f795c001c7e839c73765eadc5a9c57409fb0247b8a2495227f4e592c"
     end
     on_intel do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "cb3a10d56e543761edbb9b52875b3622d1e577c9ec10d5b92c8bfbc36624c7ce"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.2/rbtop-v0.4.2-x86_64-apple-darwin.tar.gz"
+      sha256 "2274b6b42175737845f9ad5a36a2e7d7c089052d5b251e2c6df0390285158483"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "68ac8e7ecea8dc69ddab8d6bf8f630c7e4b3cb07d940ae75cd12ce6952e5223a"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.2/rbtop-v0.4.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b3d9ad1e22533676e3c8843f4ba6826cf7ee19d96aa1fa023abbab2022570e19"
     end
     on_intel do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.1/rbtop-v0.4.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "454f4a4b2a9fdb2bf708563c6b163cbb65bb4c1f0e88558e2443dd527e6cec88"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.4.2/rbtop-v0.4.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "bc261bb206494354421d1af1e9b8998a92639e669085590f89ab3e2c4d5b2fcd"
     end
   end
 
@@ -33,6 +33,7 @@ class Rbtop < Formula
     # rbtop looks in <prefix>/share/rbtop/themes next to its bin/ directory
     pkgshare.install "themes"
     doc.install "README.md", "README.de.md", "CHANGELOG.md"
+    man1.install "rbtop.1" if File.exist?("rbtop.1") # archives from 0.4.2 on
   end
 
   test do
