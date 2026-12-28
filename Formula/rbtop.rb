@@ -3,28 +3,28 @@
 class Rbtop < Formula
   desc "Bashtop rewritten in Rust: fast terminal resource monitor"
   homepage "https://github.com/gbomacfly/rbtop"
-  version "0.5.0"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.5.0/rbtop-v0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "22e48e317ac7e9badbeca7eae61e3710c18afdbf910380aa10bb5ade3a822a2b"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.6.0/rbtop-v0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6cdbdc7336995d59a2c093edbc621554d62c1bf76a296a65d9232d351b5b9468"
     end
     on_intel do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.5.0/rbtop-v0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "153c97497c8b3699e5c5548a9320805b81be3ab494e109ba317fb8d3b9ab4dbd"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.6.0/rbtop-v0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d0844547f42389ada1ff35c9295d9d8ad2955cc477c8402188e0204d23705107"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.5.0/rbtop-v0.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "dad2dba0d2df0a95b150a0b0b959124c7c5e03b6ab25ed1f48b292fe6a993bf9"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.6.0/rbtop-v0.6.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b85507e56db27864ac043ec7c1d822bbd9f5f616d885e7aa74aa6753d697244c"
     end
     on_intel do
-      url "https://github.com/gbomacfly/rbtop/releases/download/v0.5.0/rbtop-v0.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "32d26cb0df7abbaca1c8d2b1f352715b2f9764f09b0b14c479f67fb160f5d332"
+      url "https://github.com/gbomacfly/rbtop/releases/download/v0.6.0/rbtop-v0.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b3fc28f8aa908655317b6f158841e4401d6b0d199903dc00da09fdd518183827"
     end
   end
 
@@ -34,6 +34,7 @@ class Rbtop < Formula
     pkgshare.install "themes"
     doc.install "README.md", "README.de.md", "CHANGELOG.md"
     man1.install "rbtop.1" if File.exist?("rbtop.1") # archives from 0.4.2 on
+    (man/"de/man1").install "rbtop.de.1" => "rbtop.1" if File.exist?("rbtop.de.1") # from 0.6.0 on
   end
 
   test do
