@@ -2,17 +2,17 @@
 class Groovelint < Formula
   desc "Checks, tags, sorts and looks after your music library"
   homepage "https://gbomacfly.github.io/groovelint/"
-  version "0.20.2"
+  version "0.20.3"
   license "Apache-2.0"
   depends_on :macos
 
   on_arm do
-    url "https://github.com/gbomacfly/groovelint/releases/download/v0.20.2/groovelint-v0.20.2-aarch64-apple-darwin.tar.gz"
-    sha256 "8a7ca7b040aecc825fa68499ce20c59e0017f51733334e4174222f0184f84cef"
+    url "https://github.com/gbomacfly/groovelint/releases/download/v0.20.3/groovelint-v0.20.3-aarch64-apple-darwin.tar.gz"
+    sha256 "648294ec8a73df43a9eb2ea2d723f27062fc2be9b74aeaccd2f10d19b618cdcb"
   end
   on_intel do
-    url "https://github.com/gbomacfly/groovelint/releases/download/v0.20.2/groovelint-v0.20.2-x86_64-apple-darwin.tar.gz"
-    sha256 "a38ab7194bf5f1401190ee50829e7ef51832320742c11a9527faa07b514233a9"
+    url "https://github.com/gbomacfly/groovelint/releases/download/v0.20.3/groovelint-v0.20.3-x86_64-apple-darwin.tar.gz"
+    sha256 "dc3080b656f71324e8f46f2482a8b5bf91429301676390ff6737d76355504ee7"
   end
 
   def install
