@@ -5,29 +5,29 @@
 class Watchyourlan < Formula
   desc "Lightweight network IP scanner with web GUI - fork of aceberg/WatchYourLAN"
   homepage "https://github.com/gbomacfly/WatchYourLAN"
-  version "2.21.0"
+  version "2.22.0"
   license "MIT"
 
   depends_on "arp-scan"
   depends_on :linux
 
   if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/gbomacfly/WatchYourLAN/releases/download/v2.21.0/watchyourlan_2.21.0_linux_amd64.tar.gz"
-    sha256 "d961cc633f12bca4c65cd521877e6c2ae9269fd5f3ebd8c37b730f66d29b97bd"
+    url "https://github.com/gbomacfly/WatchYourLAN/releases/download/v2.22.0/watchyourlan_2.22.0_linux_amd64.tar.gz"
+    sha256 "c5eec37ee8606e19e16c8a3a1305d57352f9bc207f3a2f45325344d2ebbdc81d"
     define_method(:install) do
       bin.install "watchyourlan"
     end
   end
   if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-    url "https://github.com/gbomacfly/WatchYourLAN/releases/download/v2.21.0/watchyourlan_2.21.0_linux_armv6.tar.gz"
-    sha256 "b90ca1cb2b3528c51371afda2f731fcafe745bd061d90a56a92c980df3f24ce8"
+    url "https://github.com/gbomacfly/WatchYourLAN/releases/download/v2.22.0/watchyourlan_2.22.0_linux_armv6.tar.gz"
+    sha256 "48a304df585b1cd2dbd0693e20194b2483b9995703e7afc88cce9f6663fd39a5"
     define_method(:install) do
       bin.install "watchyourlan"
     end
   end
   if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/gbomacfly/WatchYourLAN/releases/download/v2.21.0/watchyourlan_2.21.0_linux_arm64.tar.gz"
-    sha256 "761775c9525f66e040e3b95863a7a6dc07dc761703b938a4ea5274499b9f120a"
+    url "https://github.com/gbomacfly/WatchYourLAN/releases/download/v2.22.0/watchyourlan_2.22.0_linux_arm64.tar.gz"
+    sha256 "1645d94798968ad441fa48d5885bd5ee3867e9deaed283cc97ad1b0b2960729e"
     define_method(:install) do
       bin.install "watchyourlan"
     end
