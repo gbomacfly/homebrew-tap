@@ -2,21 +2,23 @@
 class Groovelint < Formula
   desc "Checks, tags, sorts and looks after your music library"
   homepage "https://gbomacfly.github.io/groovelint/"
-  version "0.21.1"
+  version "0.22.0"
   license "Apache-2.0"
   depends_on :macos
 
   on_arm do
-    url "https://github.com/gbomacfly/groovelint/releases/download/v0.21.1/groovelint-v0.21.1-aarch64-apple-darwin.tar.gz"
-    sha256 "65b4820ca9325a43f1f66a5b4917267fb3675c8d8e057d62086b52547ca0ad5a"
+    url "https://github.com/gbomacfly/groovelint/releases/download/v0.22.0/groovelint-v0.22.0-aarch64-apple-darwin.tar.gz"
+    sha256 "92b8554e86502c769647c7b2e7ac78c01c22097786eb07ba5648cb662c14b92b"
   end
   on_intel do
-    url "https://github.com/gbomacfly/groovelint/releases/download/v0.21.1/groovelint-v0.21.1-x86_64-apple-darwin.tar.gz"
-    sha256 "5697ab47499baf3a2619abee132bce9479448241d8bf8d834dabdbdb59ff0b46"
+    url "https://github.com/gbomacfly/groovelint/releases/download/v0.22.0/groovelint-v0.22.0-x86_64-apple-darwin.tar.gz"
+    sha256 "ba88615a434fa85ab15a2c9cb73682833a7a5d5429982111ba1324a61b548628"
   end
 
   def install
     bin.install "groovelint"
+    man1.install "groovelint.1"
+    (man/"de/man1").install "groovelint.de.1" => "groovelint.1"
   end
 
   def caveats
