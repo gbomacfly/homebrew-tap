@@ -10,6 +10,11 @@ Ein [Homebrew](https://brew.sh)-Tap für diese Programme. Updates kommen dann mi
 | [`rbtop`](https://github.com/gbomacfly/rbtop) | zeigt, was dein Rechner gerade macht | macOS, Linux |
 | [`watchyourlan`](https://github.com/gbomacfly/WatchYourLAN) | zeigt die Geräte in deinem Netz | Linux |
 
+> [!WARNING]
+> **Von einer KI geschrieben.** Die Dateien hier, groovelint, rbtop und die Änderungen im Fork von WatchYourLAN hat eine KI
+> geschrieben (Claude, Anthropic). **Kein Mensch hat den Code Zeile für Zeile geprüft.** Das ursprüngliche WatchYourLAN
+> stammt von [aceberg](https://github.com/aceberg/WatchYourLAN), dafür gilt das nicht. Nutzung auf eigene Gefahr, siehe [LICENSE](LICENSE).
+
 ```sh
 brew install gbomacfly/tap/groovelint   # oder rbtop, watchyourlan
 ```
